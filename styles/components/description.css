@@ -1,0 +1,166 @@
+/**
+ * COMPONENT: Description
+ * Figma: Description
+ * 
+ * 描述组件 - 双行文字
+ * - 第一行：Heading 3 样式（Spectral 斜体）
+ * - 第二行：Label 1 样式（Rethink Sans）
+ * - 垂直排列，间距 4px
+ * - 悬浮时整体变蓝
+ */
+
+/* ==================
+   Description Component Base
+   ================== */
+
+.description {
+    /* Layout - From Figma */
+    display: flex;
+    width: auto;
+    /* 改为自适应文字长度 */
+    min-width: 119px;
+    /* 保留最小宽度参考 */
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    flex-shrink: 0;
+
+    /* Interactive */
+    text-decoration: none;
+    cursor: pointer;
+    transition: color var(--transition-fast);
+
+    /* Default Color */
+    color: var(--Text-Paragraph-1);
+    /* 黑色 */
+}
+
+/* ==================
+   Description States
+   ================== */
+
+/* Hover State - From Figma */
+.description:hover {
+    color: var(--Accent-Accent-1);
+    /* 品牌蓝 */
+}
+
+.description:hover .description__title,
+.description:hover .description__subtitle {
+    color: var(--Accent-Accent-1);
+}
+
+/* Focus State */
+.description:focus-visible {
+    outline: 2px solid var(--color-focus-ring);
+    outline-offset: 2px;
+}
+
+/* ==================
+   Description Elements
+   ================== */
+
+/* 主标题 - Heading 3 样式 */
+.description__title {
+    font-family: var(--font-family-heading-alt);
+    /* Spectral */
+    font-size: var(--font-size-h3);
+    font-style: var(--font-style-h3);
+    /* italic */
+    font-weight: var(--font-weight-h3);
+    line-height: var(--line-height-h3);
+    letter-spacing: var(--letter-spacing-h3);
+    color: inherit;
+    margin: 0;
+    transition: color var(--transition-fast);
+}
+
+/* 副标题 - Label 1 样式 */
+.description__subtitle {
+    font-family: var(--font-family-label1);
+    font-size: var(--font-size-label1);
+    font-style: normal;
+    font-weight: var(--font-weight-label1);
+    line-height: var(--line-height-label1);
+    letter-spacing: var(--letter-spacing-label1);
+    color: inherit;
+    margin: 0;
+    transition: color var(--transition-fast);
+}
+
+/* ==================
+   Description Variants
+   ================== */
+
+/* 反色版本 */
+.description--inverse {
+    color: var(--Background-Background-1);
+    /* 白色 */
+}
+
+.description--inverse:hover {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* 次要样式 */
+.description--secondary .description__title,
+.description--secondary .description__subtitle {
+    color: var(--Text-Paragraph-2);
+    /* 灰色 */
+}
+
+.description--secondary:hover .description__title,
+.description--secondary:hover .description__subtitle {
+    color: var(--Text-Paragraph-1);
+    /* 悬浮变黑 */
+}
+
+/* 居中对齐 */
+.description--center {
+    align-items: center;
+    text-align: center;
+}
+
+/* 右对齐 */
+.description--right {
+    align-items: flex-end;
+    text-align: right;
+}
+
+/* ==================
+   Description with Metadata
+   ================== */
+
+.description--with-meta {
+    height: auto;
+}
+
+.description__meta {
+    font-family: var(--font-family-caption);
+    font-size: var(--font-size-caption);
+    font-weight: var(--font-weight-caption);
+    line-height: var(--line-height-caption);
+    letter-spacing: var(--letter-spacing-caption);
+    color: var(--Text-Paragraph-2);
+    margin: 0;
+    transition: color var(--transition-fast);
+}
+
+.description:hover .description__meta {
+    color: var(--Accent-Accent-1);
+}
+
+/* ==================
+   Responsive Design
+   ================== */
+
+@media (max-width: 767px) {
+    .description__title {
+        font-size: 16px;
+    }
+
+    .description__subtitle {
+        font-size: 15px;
+    }
+}

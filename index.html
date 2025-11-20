@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Collectiv Gallery - A contemporary art gallery showcasing innovative works by emerging and established artists">
+  <title>Collectiv Gallery</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ========================================
+       NAVIGATION
+       ======================================== -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="#home" class="navbar-logo">collectiv</a>
+      <ul class="navbar-menu">
+        <li><a href="#on-view" class="navbar-link" data-page="on-view">On View</a></li>
+        <li><a href="#about" class="navbar-link" data-page="about">About</a></li>
+        <li><a href="#contact" class="navbar-link" data-page="contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========================================
+       HOME PAGE
+       ======================================== -->
+  <main id="home" class="page active">
+    
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero-title">Collectiv Gallery</h1>
+        <p class="hero-subtitle">A center for advocates and offering a dynamic space for both emerging and established artists.</p>
+        <img src="images/hero-artwork.jpg" alt="Featured Artwork" class="hero-image">
+      </div>
+    </section>
+
+    <!-- Photography Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Photography</h2>
+          <a href="#on-view" class="view-all-link">View All</a>
+        </div>
+        <div class="grid-2">
+          <!-- Large Image -->
+          <div class="artwork-card">
+            <img src="images/photography-1.jpg" alt="Photography Artwork 1" class="artwork-card-image">
+            <h3 class="artwork-card-title">Tender Moments</h3>
+            <p class="artwork-card-artist">Sarah Johnson</p>
+          </div>
+          <!-- Small Image -->
+          <div class="artwork-card">
+            <img src="images/photography-2.jpg" alt="Photography Artwork 2" class="artwork-card-image">
+            <h3 class="artwork-card-title">Silver Reflections</h3>
+            <p class="artwork-card-artist">Marcus Chen</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Painting & Drawing Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Painting & Drawing</h2>
+          <a href="#on-view" class="view-all-link">View All</a>
+        </div>
+        <div class="grid-3">
+          <div class="artwork-card">
+            <img src="images/painting-1.jpg" alt="Painting 1" class="artwork-card-image">
+            <h3 class="artwork-card-title">Autumn Landscape</h3>
+            <p class="artwork-card-artist">Emily Rodriguez</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/painting-2.jpg" alt="Painting 2" class="artwork-card-image">
+            <h3 class="artwork-card-title">Golden Hour</h3>
+            <p class="artwork-card-artist">David Park</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/painting-3.jpg" alt="Painting 3" class="artwork-card-image">
+            <h3 class="artwork-card-title">Urban Dreams</h3>
+            <p class="artwork-card-artist">Lisa Anderson</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sculpture Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Sculpture</h2>
+          <a href="#on-view" class="view-all-link">View All</a>
+        </div>
+        <div class="grid-3">
+          <div class="artwork-card">
+            <img src="images/sculpture-1.jpg" alt="Sculpture 1" class="artwork-card-image">
+            <h3 class="artwork-card-title">Purple Horizons</h3>
+            <p class="artwork-card-artist">Alex Turner</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/sculpture-2.jpg" alt="Sculpture 2" class="artwork-card-image">
+            <h3 class="artwork-card-title">Infinite Loop</h3>
+            <p class="artwork-card-artist">Maria Santos</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/sculpture-3.jpg" alt="Sculpture 3" class="artwork-card-image">
+            <h3 class="artwork-card-title">Color Play</h3>
+            <p class="artwork-card-artist">James Wilson</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- This Month Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">This Month</h2>
+          <a href="#on-view" class="view-all-link">View All</a>
+        </div>
+        <div class="grid-4">
+          <!-- Add more artwork cards here -->
+          <div class="artwork-card">
+            <img src="images/featured-1.jpg" alt="Featured 1" class="artwork-card-image">
+            <h3 class="artwork-card-title">New Horizons</h3>
+            <p class="artwork-card-artist">Various Artists</p>
+            <p class="artwork-card-meta">Opening Nov 25</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/featured-2.jpg" alt="Featured 2" class="artwork-card-image">
+            <h3 class="artwork-card-title">Abstract Visions</h3>
+            <p class="artwork-card-artist">Contemporary Group</p>
+            <p class="artwork-card-meta">Nov 15 - Dec 20</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/featured-3.jpg" alt="Featured 3" class="artwork-card-image">
+            <h3 class="artwork-card-title">Light & Shadow</h3>
+            <p class="artwork-card-artist">Photo Exhibition</p>
+            <p class="artwork-card-meta">Limited Time</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/featured-4.jpg" alt="Featured 4" class="artwork-card-image">
+            <h3 class="artwork-card-title">Modern Expression</h3>
+            <p class="artwork-card-artist">Solo Show</p>
+            <p class="artwork-card-meta">Dec 1 - Jan 15</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About the Gallery Section -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div>
+            <img src="images/gallery-interior.jpg" alt="Gallery Interior" class="hero-image">
+          </div>
+          <div style="display: flex; flex-direction: column; justify-content: center;">
+            <h2>About the Gallery</h2>
+            <p>Nestled in the heart of Brooklyn, our contemporary art gallery is a vibrant space dedicated to showcasing innovative and thought-provoking works by emerging and established artists.</p>
+            <p>We believe in the power of art to inspire, challenge, and transform. Our carefully curated exhibitions span multiple mediums and styles, creating a dynamic environment for art lovers and collectors.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================
+       ON VIEW PAGE
+       ======================================== -->
+  <main id="on-view" class="page">
+    
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero-title">On View</h1>
+        <p class="hero-subtitle">A curated list of the best in contemporary art culture. Collectiv is a platform available for both curators and collectors.</p>
+      </div>
+    </section>
+
+    <!-- Painting & Drawing Section -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Painting & Drawing</h2>
+        <div class="grid-auto">
+          <!-- Mixed size artwork cards -->
+          <div class="artwork-card">
+            <img src="images/on-view-painting-1.jpg" alt="Painting" class="artwork-card-image">
+            <h3 class="artwork-card-title">Pastoral Scene</h3>
+            <p class="artwork-card-artist">Artist Name</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/on-view-painting-2.jpg" alt="Painting" class="artwork-card-image">
+            <h3 class="artwork-card-title">Abstract Composition</h3>
+            <p class="artwork-card-artist">Artist Name</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/on-view-painting-3.jpg" alt="Painting" class="artwork-card-image">
+            <h3 class="artwork-card-title">Seascape</h3>
+            <p class="artwork-card-artist">Artist Name</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/on-view-painting-4.jpg" alt="Painting" class="artwork-card-image">
+            <h3 class="artwork-card-title">Interior Space</h3>
+            <p class="artwork-card-artist">Artist Name</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/on-view-painting-5.jpg" alt="Painting" class="artwork-card-image">
+            <h3 class="artwork-card-title">Portrait Study</h3>
+            <p class="artwork-card-artist">Artist Name</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photography Section -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Photography</h2>
+        <div class="grid-auto">
+          <div class="artwork-card">
+            <img src="images/on-view-photo-1.jpg" alt="Photography" class="artwork-card-image">
+            <h3 class="artwork-card-title">Sunset Series</h3>
+            <p class="artwork-card-artist">Photographer Name</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/on-view-photo-2.jpg" alt="Photography" class="artwork-card-image">
+            <h3 class="artwork-card-title">Urban Portrait</h3>
+            <p class="artwork-card-artist">Photographer Name</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/on-view-photo-3.jpg" alt="Photography" class="artwork-card-image">
+            <h3 class="artwork-card-title">Night Lights</h3>
+            <p class="artwork-card-artist">Photographer Name</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sculpture Section -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Sculpture</h2>
+        <div class="grid-3">
+          <div class="artwork-card">
+            <img src="images/on-view-sculpture-1.jpg" alt="Sculpture" class="artwork-card-image">
+            <h3 class="artwork-card-title">Golden Form</h3>
+            <p class="artwork-card-artist">Sculptor Name</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/on-view-sculpture-2.jpg" alt="Sculpture" class="artwork-card-image">
+            <h3 class="artwork-card-title">Modern Structure</h3>
+            <p class="artwork-card-artist">Sculptor Name</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/on-view-sculpture-3.jpg" alt="Sculpture" class="artwork-card-image">
+            <h3 class="artwork-card-title">Reflections</h3>
+            <p class="artwork-card-artist">Sculptor Name</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================
+       ABOUT PAGE
+       ======================================== -->
+  <main id="about" class="page">
+    
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero-title">About Collectiv</h1>
+        <p class="hero-subtitle">Nestled in the heart of Brooklyn, our contemporary art gallery is a vibrant space dedicated to showcasing innovative and thought-provoking works by emerging and established artists.</p>
+        <img src="images/about-hero.jpg" alt="Gallery Space" class="hero-image">
+      </div>
+    </section>
+
+    <!-- Our Mission Section -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Our Mission</h2>
+        <div class="grid-2">
+          <div>
+            <p>Collectiv Gallery champions a vision where contemporary art serves as a catalyst for meaningful conversations and cultural exchange. We are dedicated to providing a platform for both emerging talents and established masters, fostering an environment where creativity thrives and boundaries are challenged.</p>
+            <p>Our mission is to democratize access to fine art, making it approachable and engaging for all audiences while maintaining the highest standards of curation and presentation.</p>
+          </div>
+          <div>
+            <p>Through carefully curated exhibitions, educational programs, and community engagement initiatives, we strive to build bridges between artists and audiences, collectors and creators, tradition and innovation.</p>
+            <p>We believe that art has the power to transform perspectives, spark dialogue, and inspire change. Every exhibition we host is designed to challenge conventions and invite viewers to see the world through new eyes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit Section -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Visit</h2>
+        <div class="grid-2">
+          <div>
+            <h3>Artwork hours</h3>
+            <p>Tuesday - Sunday: 10:00 AM - 6:00 PM</p>
+            <p>Monday: Closed</p>
+            
+            <h3 style="margin-top: var(--spacing-lg);">Location</h3>
+            <p>123 Gallery Street<br>Brooklyn, NY 11201</p>
+            
+            <h3 style="margin-top: var(--spacing-lg);">Contact</h3>
+            <p>info@collectivgallery.com<br>(555) 123-4567</p>
+          </div>
+          <div>
+            <img src="images/about-building.jpg" alt="Gallery Building" class="hero-image">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Leadership</h2>
+        <div class="grid-3">
+          <div class="artwork-card">
+            <img src="images/portrait-1.jpg" alt="Amanda Lee" class="artwork-card-image">
+            <h3 class="artwork-card-title">Amanda Lee</h3>
+            <p class="artwork-card-artist">Founder & Director</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/portrait-2.jpg" alt="Jane Doe" class="artwork-card-image">
+            <h3 class="artwork-card-title">Jane Doe</h3>
+            <p class="artwork-card-artist">Chief Curator</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/portrait-3.jpg" alt="Mark Davis" class="artwork-card-image">
+            <h3 class="artwork-card-title">Mark Davis</h3>
+            <p class="artwork-card-artist">Head of Exhibitions</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/portrait-4.jpg" alt="Sarah Chen" class="artwork-card-image">
+            <h3 class="artwork-card-title">Sarah Chen</h3>
+            <p class="artwork-card-artist">Community Director</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/portrait-5.jpg" alt="Michael Brown" class="artwork-card-image">
+            <h3 class="artwork-card-title">Michael Brown</h3>
+            <p class="artwork-card-artist">Collections Manager</p>
+          </div>
+          <div class="artwork-card">
+            <img src="images/portrait-6.jpg" alt="Emma Wilson" class="artwork-card-image">
+            <h3 class="artwork-card-title">Emma Wilson</h3>
+            <p class="artwork-card-artist">Education Coordinator</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================
+       FOOTER (Shared across all pages)
+       ======================================== -->
+  <footer class="footer">
+    <div class="footer-content">
+      
+      <!-- Footer Grid -->
+      <div class="footer-grid">
+        
+        <!-- Opened Hours -->
+        <div class="footer-column">
+          <h4>Opened hrs</h4>
+          <p>Tuesday - Sunday<br>10:00 AM - 6:00 PM</p>
+          <p>Monday: Closed</p>
+        </div>
+
+        <!-- Store -->
+        <div class="footer-column">
+          <h4>Store</h4>
+          <a href="#">Shop Prints</a>
+          <a href="#">Artist Collaborations</a>
+          <a href="#">Merchandise</a>
+        </div>
+
+        <!-- Connect -->
+        <div class="footer-column">
+          <h4>Connect</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+          <a href="#">Newsletter</a>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-column footer-newsletter">
+          <h4>Newsletter</h4>
+          <p style="margin-bottom: var(--spacing-sm);">Stay updated with our latest exhibitions</p>
+          <input type="email" placeholder="Your email address" aria-label="Email address">
+          <button type="submit">Subscribe</button>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p class="footer-copyright">New work. New &lt;week.&gt;</p>
+        <div class="footer-logo">collectiv</div>
+        <p class="footer-copyright">© Collectiv Gallery, All rights reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>

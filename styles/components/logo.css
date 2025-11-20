@@ -1,0 +1,296 @@
+/**
+ * COMPONENT: Logo
+ * Figma: Logo component
+ * 
+ * 品牌 Logo 组件 - "cllv" SVG 文字
+ * - 1:1 正方形容器（可选）
+ * - 带边框版本或无边框版本
+ * - 使用 Logo.svg 文件
+ * 
+ * 使用场景：
+ * - 导航栏 Logo
+ * - 页脚 Logo  
+ * - 品牌展示
+ */
+
+/* ==================
+   Logo Component Base
+   ================== */
+
+.logo {
+    /* Layout - From Figma */
+    display: flex;
+    width: 440px;
+    height: 440px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    aspect-ratio: 1 / 1;
+
+    /* Style - From Figma */
+    border: 1px solid var(--Divider-Divider-1);
+
+    /* Colors */
+    background-color: transparent;
+
+    /* Interactive */
+    text-decoration: none;
+    transition: transform var(--transition-base),
+        border-color var(--transition-base);
+
+    /* Remove default styles */
+    padding: 0;
+    position: relative;
+}
+
+/* ==================
+   Logo States
+   ================== */
+
+.logo:hover {
+    transform: scale(1.02);
+    border-color: var(--Accent-Accent-1);
+}
+
+.logo:focus-visible {
+    outline: 2px solid var(--color-focus-ring);
+    outline-offset: 4px;
+}
+
+/* ==================
+   Logo SVG/Image
+   ================== */
+
+.logo__icon {
+    /* SVG 容器 */
+    width: 40%;
+    /* SVG 占容器的 40% */
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo__icon img,
+.logo__icon svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* 如果需要文字版本（纯文本）*/
+.logo__text {
+    display: block;
+    line-height: 1;
+    user-select: none;
+    font-family: var(--font-family-heading);
+    font-size: 48px;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    color: var(--Text-Paragraph-1);
+    transition: color var(--transition-fast);
+}
+
+.logo:hover .logo__text {
+    color: var(--Accent-Accent-1);
+}
+
+/* ==================
+   Logo Variants
+   ================== */
+
+/* 无边框版本 */
+.logo--no-border {
+    border: none;
+}
+
+/* 反色版本（深色背景） */
+.logo--inverse {
+    border-color: var(--Background-Background-1);
+}
+
+.logo--inverse .logo__icon img,
+.logo--inverse .logo__icon svg {
+    filter: brightness(0) invert(1);
+    /* 变为白色 */
+}
+
+.logo--inverse:hover {
+    border-color: var(--Accent-Accent-1);
+}
+
+/* 品牌蓝色版本 */
+.logo--primary {
+    border-color: var(--Accent-Accent-1);
+}
+
+.logo--primary .logo__icon img,
+.logo--primary .logo__icon svg {
+    filter: brightness(0) saturate(100%) invert(25%) sepia(88%) saturate(5679%) hue-rotate(227deg) brightness(99%) contrast(97%);
+}
+
+/* ==================
+   Logo Size Variants
+   ================== */
+
+/* 大尺寸 (默认) */
+.logo--large {
+    width: 440px;
+    height: 440px;
+}
+
+.logo--large .logo__text {
+    font-size: 48px;
+}
+
+/* 中等尺寸 */
+.logo--medium {
+    width: 220px;
+    height: 220px;
+}
+
+.logo--medium .logo__text {
+    font-size: 32px;
+}
+
+/* 小尺寸（导航栏/页脚用） */
+.logo--small {
+    width: 110px;
+    height: 110px;
+}
+
+.logo--small .logo__text {
+    font-size: 18px;
+}
+
+/* 超小尺寸 */
+.logo--tiny {
+    width: 60px;
+    height: 60px;
+    border-width: 0.5px;
+}
+
+.logo--tiny .logo__text {
+    font-size: 12px;
+}
+
+/* ==================
+   Logo Inline (行内版本)
+   用于导航栏等需要自适应的场景
+   ================== */
+
+.logo--inline {
+    width: auto;
+    height: auto;
+    aspect-ratio: auto;
+    padding: var(--space-2) var(--space-3);
+    border: none;
+}
+
+.logo--inline .logo__icon {
+    width: 80px;
+    /* 固定行内版本图标宽度 */
+}
+
+.logo--inline .logo__text {
+    font-size: var(--font-size-h3);
+}
+
+.logo--inline:hover {
+    transform: none;
+}
+
+.logo--inline:hover .logo__text {
+    color: var(--Accent-Accent-1);
+}
+
+/* ==================
+   Responsive Design
+   ================== */
+
+@media (max-width: 1439px) {
+    .logo {
+        width: 220px;
+        height: 220px;
+    }
+
+    .logo--large {
+        width: 220px;
+        height: 220px;
+    }
+
+    .logo--medium {
+        width: 110px;
+        height: 110px;
+    }
+}
+
+@media (max-width: 767px) {
+    .logo {
+        width: 110px;
+        height: 110px;
+    }
+
+    .logo--large {
+        width: 110px;
+        height: 110px;
+    }
+
+    .logo--medium {
+        width: 80px;
+        height: 80px;
+    }
+
+    .logo--small {
+        width: 60px;
+        height: 60px;
+    }
+
+    .logo--inline .logo__icon {
+        width: 60px;
+    }
+}
+
+/**
+ * USAGE EXAMPLES
+ * 
+ * 基本用法（SVG 图片）：
+ * <a href="#home" class="logo">
+ *   <span class="logo__icon">
+ *     <img src="images/Logo.svg" alt="cllv">
+ *   </span>
+ * </a>
+ * 
+ * 无边框版本：
+ * <a href="#home" class="logo logo--no-border">
+ *   <span class="logo__icon">
+ *     <img src="images/Logo.svg" alt="cllv">
+ *   </span>
+ * </a>
+ * 
+ * 不同尺寸：
+ * <a href="#home" class="logo logo--medium">
+ *   <span class="logo__icon">
+ *     <img src="images/Logo.svg" alt="cllv">
+ *   </span>
+ * </a>
+ * 
+ * 行内版本（导航栏）：
+ * <a href="#home" class="logo logo--inline">
+ *   <span class="logo__icon">
+ *     <img src="images/Logo.svg" alt="cllv">
+ *   </span>
+ * </a>
+ * 
+ * 反色版本（深色背景）：
+ * <a href="#home" class="logo logo--inverse">
+ *   <span class="logo__icon">
+ *     <img src="images/Logo.svg" alt="cllv">
+ *   </span>
+ * </a>
+ * 
+ * 纯文字版本（备用，如果 SVG 不可用）：
+ * <a href="#home" class="logo">
+ *   <span class="logo__text">cllv</span>
+ * </a>
+ */

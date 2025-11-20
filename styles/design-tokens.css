@@ -1,0 +1,314 @@
+/**
+ * DESIGN TOKENS
+ * 从 Figma Dev Mode 提取的精确设计令牌
+ * 
+ * 变量命名规则：
+ * 1. 使用 Figma 原始变量名（--Accent-Accent-1）
+ * 2. 提供语义化别名便于使用（--color-primary）
+ * 
+ * 修改设计时只需更新 Figma 变量部分
+ */
+
+:root {
+    /* ============================================
+     COLORS - From Figma Variables
+     ============================================ */
+
+    /* ----------------
+     Figma Color Variables (原始值)
+     保持与 Figma 完全一致的命名
+     ---------------- */
+
+    /* Accent Colors */
+    --Accent-Accent-1: #193AF6;
+
+    /* Divider Colors */
+    --Divider-Divider-1: #E0E0E0;
+
+    /* Text Colors */
+    --Text-Paragraph-1: #000;
+    --Text-Paragraph-2: #646464;
+    --Text-Heading: #2C2825;
+    /* Heading 颜色 */
+
+    /* Background Colors */
+    --Background-Background-1: #FFF;
+
+    /* ----------------
+     Semantic Color Tokens (语义化别名)
+     方便开发使用的语义化名称
+     ---------------- */
+
+    /* Primary/Brand Colors */
+    --color-primary: var(--Accent-Accent-1);
+    --color-primary-hover: #1530D1;
+    /* 悬浮时稍深 */
+
+    /* Background Colors */
+    --color-background: var(--Background-Background-1);
+    --color-background-secondary: #F9F9F9;
+    /* 次要背景（待确认） */
+
+    /* Text Colors */
+    --color-text-primary: var(--Text-Paragraph-1);
+    --color-text-secondary: var(--Text-Paragraph-2);
+    --color-text-heading: var(--Text-Heading);
+    --color-text-tertiary: #999999;
+    /* 第三级文字（待确认） */
+    --color-text-inverse: #FFFFFF;
+    /* 反色文字（用于深色背景） */
+
+    /* Border/Divider Colors */
+    --color-border: var(--Divider-Divider-1);
+    --color-border-light: #F0F0F0;
+    /* 更浅的边框（待确认） */
+
+    /* Interactive States */
+    --color-hover-overlay: rgba(25, 58, 246, 0.08);
+    /* 悬浮遮罩 */
+    --color-focus-ring: var(--Accent-Accent-1);
+
+    /* ============================================
+     TYPOGRAPHY - From Figma Text Styles
+     ============================================ */
+
+    /* ----------------
+     Font Families
+     ---------------- */
+    --font-family-heading: 'Rethink Sans', sans-serif;
+    --font-family-heading-alt: 'Spectral', serif;
+    /* H3 + P1 使用 */
+    --font-family-body: 'Rethink Sans', sans-serif;
+
+    /* ----------------
+     Heading Styles - From Figma
+     ---------------- */
+
+    /* Heading 1 */
+    --font-size-h1: 33px;
+    --font-weight-h1: 400;
+    --line-height-h1: 120%;
+    --letter-spacing-h1: -1.32px;
+
+    /* Heading 2 */
+    --font-size-h2: 26px;
+    --font-weight-h2: 500;
+    --line-height-h2: 100%;
+    --letter-spacing-h2: -1.04px;
+
+    /* Heading 3 */
+    --font-size-h3: 18px;
+    --font-weight-h3: 500;
+    --line-height-h3: 100%;
+    --letter-spacing-h3: -0.9px;
+    --font-style-h3: italic;
+    /* H3 特殊：斜体 */
+
+    /* Heading 4 */
+    --font-size-h4: 17px;
+    --font-weight-h4: 500;
+    --line-height-h4: 120%;
+    --letter-spacing-h4: -0.765px;
+
+    /* Heading 5 */
+    --font-size-h5: 15px;
+    --font-weight-h5: 400;
+    --line-height-h5: 100%;
+    --letter-spacing-h5: -0.6px;
+
+    /* Heading 6 */
+    --font-size-h6: 12px;
+    --font-weight-h6: 500;
+    --line-height-h6: 120%;
+    --letter-spacing-h6: -0.12px;
+
+    /* ----------------
+     Body/Paragraph Styles - From Figma
+     ---------------- */
+
+    /* Paragraph 1 (Display Paragraph - 大段落) */
+    --font-size-p1: 36px;
+    --font-family-p1: var(--font-family-heading-alt);
+    /* Spectral */
+    --font-weight-p1: 400;
+    --line-height-p1: 120%;
+    --letter-spacing-p1: -1.44px;
+
+    /* Paragraph 2 (Body - 正文) */
+    --font-size-p2: 15px;
+    --font-family-p2: var(--font-family-body);
+    --font-weight-p2: 400;
+    --line-height-p2: 140%;
+    --letter-spacing-p2: -0.45px;
+
+    /* Paragraph 3 (Small Body - 小正文) */
+    --font-size-p3: 12px;
+    --font-family-p3: var(--font-family-body);
+    --font-weight-p3: 400;
+    --line-height-p3: 140%;
+    --letter-spacing-p3: -0.12px;
+
+    /* ----------------
+     Label Styles - From Figma
+     ---------------- */
+
+    /* Label 1 */
+    --font-size-label1: 17px;
+    --font-family-label1: var(--font-family-body);
+    --font-weight-label1: 400;
+    --line-height-label1: 100%;
+    --letter-spacing-label1: -0.765px;
+
+    /* Label 2 (Italic Spectral) */
+    --font-size-label2: 16px;
+    --font-family-label2: var(--font-family-heading-alt);
+    /* Spectral */
+    --font-weight-label2: 400;
+    --font-style-label2: italic;
+    --line-height-label2: 100%;
+    --letter-spacing-label2: -0.64px;
+
+    /* ----------------
+     Link Style - From Figma
+     ---------------- */
+    --font-size-link: 16px;
+    --font-family-link: var(--font-family-body);
+    --font-weight-link: 400;
+    --line-height-link: 100%;
+    --letter-spacing-link: -0.48px;
+
+    /* ----------------
+     Caption Style - From Figma
+     ---------------- */
+    --font-size-caption: 12px;
+    --font-family-caption: var(--font-family-body);
+    --font-weight-caption: 400;
+    --line-height-caption: 120%;
+    --letter-spacing-caption: -0.24px;
+
+    /* ============================================
+     SPACING - 待用户提供
+     ============================================ */
+
+    /* 基于 8px 网格系统 */
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-6: 48px;
+    --space-8: 64px;
+    --space-12: 96px;
+    --space-16: 128px;
+
+    /* ============================================
+     LAYOUT
+     ============================================ */
+
+    --container-max-width: 1440px;
+    --container-padding: var(--space-4);
+    --section-spacing: var(--space-12);
+
+    /* ============================================
+     RADIUS
+     ============================================ */
+
+    --radius-none: 0;
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-full: 9999px;
+
+    /* ============================================
+     SHADOWS
+     ============================================ */
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+    --shadow-hover: 0 8px 20px rgba(0, 0, 0, 0.12);
+
+    /* ============================================
+     TRANSITIONS
+     ============================================ */
+
+    --transition-fast: 150ms ease;
+    --transition-base: 250ms ease;
+    --transition-slow: 350ms ease;
+
+    /* ============================================
+     Z-INDEX SCALE
+     ============================================ */
+
+    --z-base: 1;
+    --z-dropdown: 100;
+    --z-sticky: 200;
+    --z-fixed: 300;
+    --z-modal: 400;
+    --z-popover: 500;
+    --z-tooltip: 600;
+}
+
+/**
+ * USAGE GUIDE
+ * 
+ * 推荐使用语义化别名：
+ * ✅ color: var(--color-primary);
+ * ✅ background: var(--color-background);
+ * ✅ color: var(--color-text-secondary);
+ * 
+ * 也可以直接使用 Figma 变量名：
+ * ✅ fill: var(--Accent-Accent-1);
+ * ✅ fill: var(--Text-Paragraph-2);
+ * 
+ * 这样从 Figma Dev Mode 复制代码时可以直接粘贴！
+ * 
+ * ==========================================
+ * TYPOGRAPHY USAGE EXAMPLES
+ * ==========================================
+ * 
+ * Heading 使用示例：
+ * h1 {
+ *   font-family: var(--font-family-heading);
+ *   font-size: var(--font-size-h1);
+ *   font-weight: var(--font-weight-h1);
+ *   line-height: var(--line-height-h1);
+ *   letter-spacing: var(--letter-spacing-h1);
+ *   color: var(--color-text-heading);
+ * }
+ * 
+ * h3 {
+ *   font-family: var(--font-family-heading-alt);  // Spectral 斜体
+ *   font-style: var(--font-style-h3);
+ * }
+ * 
+ * Paragraph 使用示例：
+ * .paragraph-large {
+ *   font-family: var(--font-family-p1);  // Spectral
+ *   font-size: var(--font-size-p1);      // 36px
+ *   line-height: var(--line-height-p1);
+ *   letter-spacing: var(--letter-spacing-p1);
+ * }
+ * 
+ * .paragraph-body {
+ *   font-family: var(--font-family-p2);  // Rethink Sans
+ *   font-size: var(--font-size-p2);      // 15px
+ *   line-height: var(--line-height-p2);  // 140%
+ * }
+ * 
+ * Label 使用示例：
+ * .label-primary {
+ *   font-size: var(--font-size-label1);
+ *   letter-spacing: var(--letter-spacing-label1);
+ * }
+ * 
+ * .label-italic {
+ *   font-family: var(--font-family-label2);  // Spectral
+ *   font-style: var(--font-style-label2);    // italic
+ * }
+ * 
+ * Link 使用示例：
+ * a {
+ *   font-size: var(--font-size-link);
+ *   letter-spacing: var(--letter-spacing-link);
+ * }
+ */

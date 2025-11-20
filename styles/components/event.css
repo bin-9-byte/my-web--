@@ -1,0 +1,182 @@
+/**
+ * COMPONENT: Event
+ * Figma: Event
+ * 
+ * 活动/展览信息组件
+ * - 三行文字，分两组显示
+ * - 第一组：标题（H5）+ 副标题（Label 2）
+ * - 第二组：日期/元数据（Caption，蓝色）
+ * - 悬浮时标题和副标题变蓝
+ */
+
+/* ==================
+   Event Component Base
+   ================== */
+
+.event {
+    /* Layout - From Figma (容器1) */
+    display: flex;
+    width: auto;
+    /* 改为自适应文字长度 */
+    min-width: 214.25px;
+    /* 保留最小宽度参考 */
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    flex-shrink: 0;
+
+    /* Interactive */
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* ==================
+   Event States
+   ================== */
+
+/* Hover State - From Figma */
+.event:hover .event__title,
+.event:hover .event__subtitle {
+    color: var(--Accent-Accent-1);
+    /* 文字1、2变蓝 */
+}
+
+/* Focus State */
+.event:focus-visible {
+    outline: 2px solid var(--color-focus-ring);
+    outline-offset: 2px;
+}
+
+/* ==================
+   Event Content Container
+   ================== */
+
+/* 文字容器2 - 包含标题和副标题 */
+.event__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    align-self: stretch;
+}
+
+/* ==================
+   Event Elements
+   ================== */
+
+/* 文字1 - 标题 (Heading 5) */
+.event__title {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h5);
+    font-style: normal;
+    font-weight: var(--font-weight-h5);
+    line-height: var(--line-height-h5);
+    letter-spacing: var(--letter-spacing-h5);
+    color: var(--Text-Paragraph-1);
+    margin: 0;
+    transition: color var(--transition-fast);
+}
+
+/* 文字2 - 副标题 (Label 2) */
+.event__subtitle {
+    font-family: var(--font-family-label2);
+    font-size: var(--font-size-label2);
+    font-style: var(--font-style-label2);
+    /* italic */
+    font-weight: var(--font-weight-label2);
+    line-height: var(--line-height-label2);
+    letter-spacing: var(--letter-spacing-label2);
+    color: var(--Text-Paragraph-1);
+    margin: 0;
+    transition: color var(--transition-fast);
+}
+
+/* 文字3 - 元数据/日期 (Caption) */
+.event__meta {
+    font-family: var(--font-family-caption);
+    font-size: var(--font-size-caption);
+    font-style: normal;
+    font-weight: var(--font-weight-caption);
+    line-height: var(--line-height-caption);
+    letter-spacing: var(--letter-spacing-caption);
+    color: var(--Accent-Accent-1);
+    /* 蓝色（不变） */
+    margin: 0;
+    /* 注意：文字3悬浮时不变色 */
+}
+
+/* ==================
+   Event Variants
+   ================== */
+
+/* 反色版本 */
+.event--inverse .event__title,
+.event--inverse .event__subtitle {
+    color: var(--Background-Background-1);
+}
+
+.event--inverse:hover .event__title,
+.event--inverse:hover .event__subtitle {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.event--inverse .event__meta {
+    color: var(--Accent-Accent-1);
+}
+
+/* 全部变色版本 */
+.event--hover-all:hover .event__meta {
+    color: var(--color-primary-hover);
+}
+
+/* 居中对齐 */
+.event--center {
+    align-items: center;
+}
+
+.event--center .event__content {
+    align-items: center;
+    text-align: center;
+}
+
+/* 右对齐 */
+.event--right {
+    align-items: flex-end;
+}
+
+.event--right .event__content {
+    align-items: flex-end;
+    text-align: right;
+}
+
+/* 紧凑版 */
+.event--compact {
+    gap: 12px;
+}
+
+.event--compact .event__content {
+    gap: 6px;
+}
+
+/* ==================
+   Responsive Design
+   ================== */
+
+@media (max-width: 767px) {
+    .event {
+        width: 100%;
+    }
+
+    .event__title {
+        font-size: 14px;
+    }
+
+    .event__subtitle {
+        font-size: 14px;
+    }
+
+    .event__meta {
+        font-size: 11px;
+    }
+}

@@ -1,0 +1,235 @@
+/**
+ * COMPONENT: Footer
+ * Figma: Footer
+ * 
+ * 页脚组件 - 包含画廊信息和链接
+ */
+
+.footer {
+    display: flex;
+    width: 925px;
+    padding: 60px 20px 0 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 150px;
+    border-top: 1px solid var(--Divider-Divider-1);
+    background-color: var(--Background-Background-1);
+}
+
+.footer__content {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    align-self: stretch;
+}
+
+.footer__contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 100px;
+    flex: 1 0 0;
+    align-self: stretch;
+}
+
+.footer__address {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    align-self: stretch;
+}
+
+.footer__address-title {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h6);
+    font-weight: var(--font-weight-h6);
+    line-height: var(--line-height-h6);
+    letter-spacing: var(--letter-spacing-h6);
+    color: var(--Text-Heading);
+    margin: 0;
+}
+
+.footer__address-line {
+    font-family: var(--font-family-p3);
+    font-size: var(--font-size-p3);
+    font-weight: var(--font-weight-p3);
+    line-height: var(--line-height-p3);
+    letter-spacing: var(--letter-spacing-p3);
+    color: var(--Text-Paragraph-1);
+    margin: 0;
+}
+
+.footer__phone {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    align-self: stretch;
+}
+
+.footer__phone-line {
+    font-family: var(--font-family-p3);
+    font-size: var(--font-size-p3);
+    font-weight: var(--font-weight-p3);
+    line-height: var(--line-height-p3);
+    letter-spacing: var(--letter-spacing-p3);
+    color: var(--Text-Paragraph-1);
+    margin: 0;
+}
+
+.footer__hours {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    flex: 1 0 0;
+}
+
+.footer__hours-title {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h6);
+    font-weight: var(--font-weight-h6);
+    line-height: var(--line-height-h6);
+    letter-spacing: var(--letter-spacing-h6);
+    color: var(--Text-Heading);
+    margin: 0;
+}
+
+.footer__hours-line {
+    font-family: var(--font-family-p3);
+    font-size: var(--font-size-p3);
+    font-weight: var(--font-weight-p3);
+    line-height: var(--line-height-p3);
+    letter-spacing: var(--letter-spacing-p3);
+    color: var(--Text-Paragraph-1);
+    margin: 0;
+}
+
+.footer__admission {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    flex: 1 0 0;
+}
+
+.footer__admission-title {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h6);
+    font-weight: var(--font-weight-h6);
+    line-height: var(--line-height-h6);
+    letter-spacing: var(--letter-spacing-h6);
+    color: var(--Text-Heading);
+    margin: 0;
+}
+
+.footer__admission-line {
+    font-family: var(--font-family-p3);
+    font-size: var(--font-size-p3);
+    font-weight: var(--font-weight-p3);
+    line-height: var(--line-height-p3);
+    letter-spacing: var(--letter-spacing-p3);
+    color: var(--Text-Paragraph-1);
+    margin: 0;
+}
+
+.footer__membership {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    flex: 1 0 0;
+}
+
+.footer__membership-title {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h6);
+    font-weight: var(--font-weight-h6);
+    line-height: var(--line-height-h6);
+    letter-spacing: var(--letter-spacing-h6);
+    color: var(--Text-Heading);
+    margin: 0;
+}
+
+.footer__membership-text {
+    font-family: var(--font-family-p3);
+    font-size: var(--font-size-p3);
+    font-weight: var(--font-weight-p3);
+    line-height: var(--line-height-p3);
+    letter-spacing: var(--letter-spacing-p3);
+    color: var(--Text-Paragraph-1);
+    margin: 0;
+}
+
+.footer__links {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    align-self: stretch;
+}
+
+.footer__social {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.footer__social-link {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h6);
+    font-weight: var(--font-weight-h6);
+    line-height: var(--line-height-h6);
+    letter-spacing: var(--letter-spacing-h6);
+    color: var(--Text-Paragraph-1);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+    margin: 0;
+}
+
+.footer__social-link:hover {
+    color: var(--Accent-Accent-1);
+}
+
+.footer__legal {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.footer__legal-link {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h6);
+    font-weight: var(--font-weight-h6);
+    line-height: var(--line-height-h6);
+    letter-spacing: var(--letter-spacing-h6);
+    color: var(--Text-Paragraph-1);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+    margin: 0;
+}
+
+.footer__legal-link:hover {
+    color: var(--Accent-Accent-1);
+}
+
+.footer__bottom {
+    display: flex;
+    padding: 80px 10px;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+    border-top: 1px solid var(--Divider-Divider-1);
+}
+
+/* Footer bottom 中的 Arrow 和 Logo 使用较大尺寸 */
+.footer__bottom .arrow {
+    width: 360px;
+    height: 360px;
+}
+
+.footer__bottom .logo {
+    width: 360px;
+    height: 360px;
+}

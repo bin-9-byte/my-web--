@@ -1,0 +1,172 @@
+/**
+ * COMPONENT: Page Link
+ * Figma: Page link
+ * 
+ * 页面跳转链接组件
+ * - 默认蓝色文字
+ * - 悬浮时颜色变为蓝色半透明
+ * - 用于页面内跳转或外部链接
+ */
+
+/* ==================
+   Page Link Component Base
+   ================== */
+
+.page-link {
+    /* Layout - From Figma */
+    display: flex;
+    width: auto;
+    /* 改为自适应文字长度 */
+    min-width: 67px;
+    /* 保留最小宽度参考 */
+    height: 16px;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+
+    /* Typography - From Figma (Link 样式) */
+    font-family: var(--font-family-link);
+    font-size: var(--font-size-link);
+    font-style: normal;
+    font-weight: var(--font-weight-link);
+    line-height: var(--line-height-link);
+    letter-spacing: var(--letter-spacing-link);
+
+    /* Colors - From Figma */
+    color: var(--Accent-Accent-1);
+    /* 默认品牌蓝 */
+
+    /* Interactive */
+    text-decoration: none;
+    cursor: pointer;
+    transition: color var(--transition-fast);
+
+    /* Remove default link styles */
+    outline: none;
+}
+
+/* ==================
+   Page Link States
+   ================== */
+
+/* Hover State - From Figma */
+.page-link:hover {
+    color: rgba(31, 65, 255, 0.6);
+    /* #1F41FF 60% 透明度 */
+}
+
+/* Active/Pressed State */
+.page-link:active {
+    color: rgba(31, 65, 255, 0.8);
+    /* 点击时稍微更深 */
+}
+
+/* Visited State */
+.page-link:visited {
+    color: var(--Accent-Accent-1);
+    /* 保持蓝色 */
+}
+
+/* Focus State */
+.page-link:focus-visible {
+    outline: 2px solid var(--color-focus-ring);
+    outline-offset: 2px;
+}
+
+/* ==================
+   Page Link Text
+   ================== */
+
+.page-link__text {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+/* ==================
+   Page Link with Icon
+   ================== */
+
+.page-link--with-icon {
+    gap: var(--space-1);
+}
+
+.page-link__icon {
+    width: 16px;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-link__icon svg {
+    width: 100%;
+    height: 100%;
+    fill: currentColor;
+}
+
+/* ==================
+   Page Link Variants
+   ================== */
+
+/* 带内边距版本 */
+.page-link--padded {
+    padding: 0 var(--space-1);
+}
+
+/* 下划线版本 */
+.page-link--underline {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.page-link--underline:hover {
+    text-decoration: none;
+}
+
+/* 悬浮显示下划线 */
+.page-link--hover-underline {
+    text-decoration: none;
+}
+
+.page-link--hover-underline:hover {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+/* 深色背景版本 */
+.page-link--on-dark {
+    color: var(--Background-Background-1);
+    /* 白色 */
+}
+
+.page-link--on-dark:hover {
+    color: rgba(255, 255, 255, 0.7);
+    /* 白色 70% */
+}
+
+/* 次要样式 */
+.page-link--secondary {
+    color: var(--Text-Paragraph-2);
+    /* 灰色 */
+}
+
+.page-link--secondary:hover {
+    color: var(--Text-Paragraph-1);
+    /* 悬浮变黑 */
+}
+
+/* ==================
+   Responsive Design
+   ================== */
+
+@media (max-width: 767px) {
+    .page-link {
+        font-size: 14px;
+        height: 14px;
+    }
+
+    .page-link--touch {
+        padding: var(--space-2);
+        height: auto;
+    }
+}

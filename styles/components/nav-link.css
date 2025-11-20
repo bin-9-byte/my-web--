@@ -1,0 +1,153 @@
+/**
+ * COMPONENT: Nav Link
+ * Figma: Nav link
+ * 
+ * 导航链接组件
+ * - 用于网站导航菜单
+ * - 悬浮时文字变为品牌蓝色
+ * 
+ * 使用场景：
+ * - 主导航栏
+ * - 页脚导航
+ * - 侧边栏
+
+菜单
+ */
+
+/* ==================
+   Nav Link Component Base
+   ================== */
+
+.nav-link {
+    /* Layout - From Figma */
+    display: flex;
+    width: auto;
+    /* 改为自适应文字长度 */
+    min-width: 59px;
+    /* 保留最小宽度参考 */
+    height: 16px;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+
+    /* Typography - From Figma (Link 样式) */
+    font-family: var(--font-family-link);
+    font-size: var(--font-size-link);
+    font-style: normal;
+    font-weight: var(--font-weight-link);
+    line-height: var(--line-height-link);
+    letter-spacing: var(--letter-spacing-link);
+
+    /* Colors - From Figma */
+    color: var(--Text-Paragraph-1);
+    /* 默认黑色 */
+
+    /* Interactive */
+    text-decoration: none;
+    cursor: pointer;
+    transition: color var(--transition-fast);
+
+    /* Remove default link styles */
+    outline: none;
+}
+
+/* ==================
+   Nav Link States
+   ================== */
+
+/* Hover State - From Figma */
+.nav-link:hover {
+    color: var(--Accent-Accent-1);
+    /* 品牌蓝 */
+}
+
+/* Active/Current Page State */
+.nav-link--active {
+    color: var(--Accent-Accent-1);
+    font-weight: 500;
+    /* 当前页面稍微加粗 */
+}
+
+/* Focus State (键盘导航) */
+.nav-link:focus-visible {
+    color: var(--Accent-Accent-1);
+    outline: 2px solid var(--color-focus-ring);
+    outline-offset: 2px;
+}
+
+/* ==================
+   Nav Link Text
+   ================== */
+
+.nav-link__text {
+    /* 文字容器 */
+    display: inline-block;
+    white-space: nowrap;
+}
+
+/* ==================
+   Nav Link Variants
+   ================== */
+
+/* 反色版本（深色背景用） */
+.nav-link--inverse {
+    color: var(--Background-Background-1);
+    /* 白色 */
+}
+
+.nav-link--inverse:hover,
+.nav-link--inverse.nav-link--active {
+    color: var(--Accent-Accent-1);
+}
+
+/* 次要导航（颜色稍浅） */
+.nav-link--secondary {
+    color: var(--Text-Paragraph-2);
+    /* 灰色 */
+}
+
+.nav-link--secondary:hover {
+    color: var(--Text-Paragraph-1);
+    /* 悬浮时变黑 */
+}
+
+/* 带内边距版本 */
+.nav-link--padded {
+    padding: 0 var(--space-1);
+}
+
+/* ==================
+   Nav Link with Underline
+   当前页面带下划线指示器
+   ================== */
+
+.nav-link--underline {
+    position: relative;
+}
+
+.nav-link--underline.nav-link--active::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: var(--Accent-Accent-1);
+}
+
+/* ==================
+   Responsive Design
+   ================== */
+
+@media (max-width: 767px) {
+    .nav-link {
+        font-size: 14px;
+        height: 14px;
+    }
+
+    /* 移动端可能需要更大的点击区域 */
+    .nav-link--touch {
+        padding: var(--space-2);
+        height: auto;
+    }
+}
